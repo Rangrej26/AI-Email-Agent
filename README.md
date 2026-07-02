@@ -1,4 +1,4 @@
-#AI Email Agent
+AI Email Agent
 
 An AI-powered Email Agent built using Python, FastAPI, Streamlit, LangChain, and Groq LLM. This application leverages Generative AI to assist users in generating professional, context-aware email responses with an intuitive web interface.
 
