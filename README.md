@@ -52,6 +52,7 @@ http://127.0.0.1:8000
 API Documentation:
 
 http://127.0.0.1:8000/docs
+
 7. Launch the Streamlit application
 
 Open a new terminal, activate the virtual environment, and run:
